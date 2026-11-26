@@ -1,8 +1,12 @@
-if [ "$(hostname)" = "nuc" ]
+# Filter host
+if [ ! "$(hostname)" = "nuc" ]
 then
-    # Are we inside a ssh session?
-    if [[ -n ${SSH_CONNECTION} || -n ${SSH_TTY} ]]
-    then
-        echo "I'm in an ssh session"
-    fi
+    exit
+fi
+echo "In nuc"
+
+if [[ -n ${SSH_CONNECTION} || -n ${SSH_TTY} ]]
+then
+    echo In ssh
+    
 fi
