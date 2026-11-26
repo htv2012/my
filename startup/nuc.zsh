@@ -1,12 +1,15 @@
 # Filter host
-if [ ! "$(hostname)" = "nuc" ]
+if [ "$(hostname)" = "nuc" ]
 then
-    exit
-fi
-echo "In nuc"
+    echo "In nuc"
 
-if [[ -n ${SSH_CONNECTION} || -n ${SSH_TTY} ]]
-then
-    echo In ssh
-    
+    if [[ -n ${SSH_CONNECTION} || -n ${SSH_TTY} ]]
+    then
+        echo In ssh
+
+        if [ -z "$ZELLIJ_SESSION_NAME" ]
+        then
+            zellij attach || zellij
+        fi
+    fi
 fi
