@@ -19,8 +19,9 @@ if [ "$HOST" = "nuc" ]
 then
     if [[ -n ${SSH_CONNECTION} || -n ${SSH_TTY} ]]
     then
-        if [ -z "$ZELLIJ_SESSION_NAME" ]
+        if [[ -z "$ZELLIJ_SESSION_NAME" && -e /tmp/zellij.txt ]]
         then
+            rm /tmp/zellij.txt
             zellij attach || zellij
         fi
     fi
