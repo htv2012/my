@@ -28,13 +28,15 @@ fz() {
             break
         fi
     done
+
+    if cmd_found fzf
+    then
+        eval "$(fzf --"$(basename "$SHELL")" 2> /dev/null)"
+    fi
+
+    bindkey "ç" fzf-cd-widget
 }
 
 fz
-if cmd_found fzf
-then
-    eval "$(fzf --"$(basename "$SHELL")" 2> /dev/null)" 
-fi
 
 
-bindkey "ç" fzf-cd-widget
