@@ -15,7 +15,7 @@ fi
 #
 # host-specific config
 #
-if [[ "$HOST" = "nuc" || "$HOST" == "lemur"]]
+if [[ "$HOST" = "nuc" || "$HOST" == "lemur" ]]
 then
     if [[ -n ${SSH_CONNECTION} || -n ${SSH_TTY} ]]
     then
