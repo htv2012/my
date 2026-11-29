@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+host="${1:-nuc}"
+ssh "$host" "touch /tmp/zellij.txt"
+ssh "$host"

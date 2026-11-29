@@ -1,3 +1,0 @@
-#!/usr/bin/env bash
-ssh nuc "touch /tmp/zellij.txt"
-ssh nuc
