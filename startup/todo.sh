@@ -1,1 +1,4 @@
-alias todo='$EDITOR $HOME/Sync/doc/todo.txt'
+todo() {
+    data="$HOME/Sync/doc/todo.txt"
+    vim -n "$data"
+}
