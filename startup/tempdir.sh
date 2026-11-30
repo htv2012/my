@@ -28,7 +28,10 @@ function tcd() {  # cd into a temp dir, create it if needed
 }
 
 function tclean() {  # Clean up old dirs
-    test -d "$tempdir_home" && rm -fr $(find "$tempdir_home" -mtime +60)
+    #test -d "$tempdir_home" && rm -fr $(find "$tempdir_home" -mtime +60)
+    echo This function is under development
+    echo It should not delete the .stfolder dir
+    echo which is used by Syncthing
 }
 
 # Setup autocompletion for bash
