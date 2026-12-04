@@ -1,4 +1,4 @@
 todo() {
     data="$HOME/Sync/doc/todo.txt"
-    vim -n "$data"
+    vim "$@" -n "$data"
 }
