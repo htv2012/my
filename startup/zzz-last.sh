@@ -23,6 +23,7 @@ then
         then
             rm /tmp/zellij.txt
             zellij attach || zellij
+            logout
         fi
     fi
 fi
