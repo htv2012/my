@@ -21,7 +21,7 @@ def format_bullet(text, width):
     # Format
     wrapper = textwrap.TextWrapper(
         width=width,
-        initial_indent=f"{indent}* ",
+        initial_indent=f"{indent}- ",
         subsequent_indent=f"{indent}  "
     )
     formatted = "\n".join(wrapper.fill(bullet) for bullet in bullets)
