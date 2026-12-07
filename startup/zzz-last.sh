@@ -13,17 +13,14 @@ then
 fi
 
 #
-# host-specific config
+# Start zellij if a sentinel exists
 #
-if [[ "$HOST" = "nuc" || "$HOST" == "lemur" ]]
+if [[ -n ${SSH_CONNECTION} || -n ${SSH_TTY} ]]
 then
-    if [[ -n ${SSH_CONNECTION} || -n ${SSH_TTY} ]]
+    if [[ -z "$ZELLIJ_SESSION_NAME" && -e /tmp/zellij.txt ]]
     then
-        if [[ -z "$ZELLIJ_SESSION_NAME" && -e /tmp/zellij.txt ]]
-        then
-            rm /tmp/zellij.txt
-            zellij attach || zellij
-            logout
-        fi
+        rm /tmp/zellij.txt
+        zellij attach || zellij
+        logout
     fi
 fi
