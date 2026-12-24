@@ -2,8 +2,7 @@
 # ============================================================================
 # cd and friends
 # ============================================================================
-CDPATH="."
-CDPATH=$(append_if_exists $CDPATH ..)
+CDPATH=".:..:/media"
 CDPATH=$(append_if_exists "$CDPATH" "$HOME")
 CDPATH=$(append_if_exists "$CDPATH" "$HOME/Sync")
 CDPATH=$(append_if_exists "$CDPATH" "$HOME/workspaces")
@@ -25,6 +24,7 @@ CDPATH=$(append_if_exists "$CDPATH" "$PROJECTSROOT/rust-sandbox")
 CDPATH=$(append_if_exists "$CDPATH" "$SYNODRIVE")
 CDPATH=$(append_if_exists "$CDPATH" "$SYNODRIVE/src")
 CDPATH=$(append_if_exists "$CDPATH" ~/.CMVolumes)
+CDPATH=$(append_if_exists "$CDPATH" /media)
 CDPATH=$(append_if_exists "$CDPATH" "/media/$USER")
 CDPATH=$(append_if_exists "$CDPATH" /mnt)
 CDPATH=$(append_if_exists "$CDPATH" /Volumes)
