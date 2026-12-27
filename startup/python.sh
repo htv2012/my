@@ -49,7 +49,15 @@ then
     alias whichpy='which python | tee >(pbcopy)'
 elif is_linux
 then
-    alias whichpy='which python | tee >(xsel -b)'
+    if [ "$XDG_SESSION_TYPE" = "wayland" ]
+    then
+        alias whichpy='which python | tee >(wl-copy)'
+    elif [ "$XDG_SESSION_TYPE" = "x11" ]
+    then
+        alias whichpy='which python | tee >(xsel -b)'
+    else
+        alias whichpy='which python'
+    fi
 fi
 
 
