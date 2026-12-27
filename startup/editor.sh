@@ -12,7 +12,7 @@ then
     PATH=$(append_if_exists "$PATH" /opt/nvim-linux-x86_64/bin)
 fi
 
-for editor in vim nano
+for editor in vim vi nano
 do
     if cmd_found $editor
     then
