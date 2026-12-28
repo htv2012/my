@@ -12,11 +12,11 @@ dest=$HOME
 
 # home
 mkdir -p "$dest"
-stow --dotfiles --dir=$src --target=$dest home
+stow --adopt --dotfiles --dir=$src --target=$dest home
 
 # .config
 mkdir -p $dest/.config
-stow  --dotfiles --dir=$src --target=$dest/.config config
+stow --adopt  --dotfiles --dir=$src --target=$dest/.config config
 
-tree -a $dest
+#tree -a $dest
 
