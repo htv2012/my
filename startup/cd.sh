@@ -2,7 +2,7 @@
 # ============================================================================
 # cd and friends
 # ============================================================================
-CDPATH=".:..:/media"
+CDPATH=".:.."
 CDPATH=$(append_if_exists "$CDPATH" "$HOME")
 CDPATH=$(append_if_exists "$CDPATH" "$HOME/Sync")
 CDPATH=$(append_if_exists "$CDPATH" "$HOME/workspaces")

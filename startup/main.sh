@@ -29,7 +29,6 @@ then
     fi
 fi
 
-alias cheat=cht.sh
 alias path='showpath.py $PATH'
 alias ping3='ping -c3'
 alias reshell='exec $SHELL'
@@ -37,6 +36,9 @@ alias reshell='exec $SHELL'
 # Table: script to show csv file
 alias table='uv run $HOME/my/bin/table.py'
 
+cheat() {
+    cht.sh "$@" | less -R
+}
 first_exist() {  # Find first tool that exists
     for tool
     do
@@ -73,4 +75,3 @@ x() {  # Touch a file and make it executable
     touch "$@"
     chmod +x "$@"
 }
-
