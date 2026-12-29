@@ -17,4 +17,12 @@
     "light": "One Light",
     "dark": "One Dark",
   },
+  "languages": {
+    "Python": {
+      "language_servers": [
+        "ty",
+        "!basedpyright"
+      ]
+    }
+  }
 }
