@@ -5,8 +5,8 @@ Create a new Jekyll post
 
 import argparse
 import datetime
-import pathlib
 import json
+import pathlib
 import re
 
 
@@ -36,7 +36,7 @@ def main():
                 f"published: {json.dumps(args.published)}\n",
                 f"title: {title}\n",
                 f"description: {args.description}\n",
-                "tags:\n"
+                "tags:\n",
             ]
         )
         stream.writelines([f"  - {tag}\n" for tag in args.tags])
